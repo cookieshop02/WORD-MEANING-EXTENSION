@@ -1,0 +1,16 @@
+{
+    "manifest_version": 3,
+    "name": "Word Meaning Extension",
+    "version": "1.0",
+    "description": "Click a word to see its meaning",
+    "permissions": ["activeTab", "scripting"],
+    "content_scripts": [
+        {
+        "matches": ["<all_urls>"],
+        "js": ["content.js"]
+        }
+    ],
+    "action":{
+        "default_icon": "dictionary.png"
+    }
+}
